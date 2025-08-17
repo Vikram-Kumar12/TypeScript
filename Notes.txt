@@ -1,0 +1,16 @@
+-> TypeScript is a superset of JavaScript developed by Microsoft that adds static typing and other powerful features to JavaScript.
+It compiles down to regular JavaScript, which browsers can understand.
+TypeScript provide type sefty.
+
+Tsconfig file me basically ham wo sare chij rakhte hai jisko nhi chalana hai , aa phir error dena ho, means 
+example: var a; // ham bolnge bhai dekh agr yesa koi variable hai jiska value asign nhi kiya gya hai usko mt complie hone dena, aa phir yesa koi function hai jo null return kar rha hai usko mt compile karna, ye sare bat ham tsconfig.js fil eme batate hai. 
+-> tsc --init , tsconfig.js file initialize hoga
+-> tsc --watch , mera code automatic compile hote rahega after some changes like nodemon.
+
+
+1. npm init --y
+2. npm i --save-dev typescript
+3. npx tsc --init
+
+4. npx create-snowpack-app . --template @snowpack/app-template-blank-typescript
+5. npx create-snowpack-app . --template @snowpack/app-template-blank-typescript --force

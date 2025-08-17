@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "es6",               // Use ESM syntax
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true
+  }
+}
